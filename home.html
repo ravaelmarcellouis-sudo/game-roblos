@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <div class="page-container">
+        <!-- Left Sidebar -->
+        <div class="left-sidebar">
+            <div class="sidebar-logo"><img id="sidebar-logo" alt="Roblox Logo"></div>
+            <ul class="sidebar-nav">
+                <li class="nav-item active"><span class="material-icons">home</span> Home</li>
+                <li class="nav-item"><span class="material-icons">games</span> Experiences</li>
+                <li class="nav-item"><span class="material-icons">person_outline</span> Avatar</li>
+                <li class="nav-item"><span class="material-icons">storefront</span> Marketplace</li>
+                <li class="nav-item"><span class="material-icons">chat_bubble_outline</span> Messages</li>
+            </ul>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="header">
+                <div class="search-bar">
+                    <span class="material-icons">search</span><input type="text" placeholder="Search">
+                </div>
+                <div class="header-icons">
+                    <span class="material-icons">notifications_none</span>
+                    <div id="robux-display" class="robux-display"></div>
+                    <span class="material-icons">settings</span>
+                </div>
+            </div>
+
+            <!-- Welcome Banner -->
+            <div id="welcome-banner" class="welcome-banner"></div>
+
+            <!-- Continue Carousel -->
+            <div id="continue-section" class="category-section"></div>
+
+            <!-- Recommended Carousel -->
+            <div id="recommended-section" class="category-section"></div>
+            
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="config.js"></script>
+    <script src="home.js"></script>
+</body>
+</html>

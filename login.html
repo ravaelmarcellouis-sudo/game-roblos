@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In - Roblox</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <!-- New wrapper class to scope our styles -->
+    <div class="login-page-wrapper">
+        <div class="login-container">
+            <!-- Left Branding Panel -->
+            <div class="login-branding-panel">
+                <img src="images/roblox-logo-white.svg" alt="Roblox Logo" class="branding-logo">
+                <h1>Millions of Experiences.</h1>
+                <p>One endless universe to explore. Log in to join the fun.</p>
+            </div>
+
+            <!-- Right Form Panel -->
+            <div class="login-form-panel">
+                <h2>Log In</h2>
+                <form id="login-form">
+                    <div class="input-group">
+                        <input type="text" id="username" placeholder="Username/Email/Phone" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="btn-login">Log In</button>
+                    <a href="#" class="forgot-password">Forgot Password or Username?</a>
+                </form>
+
+                <div class="divider">
+                    <span>Or</span>
+                </div>
+
+                <div class="social-logins">
+                    <button class="social-btn apple"><i class="material-icons">apple</i></button>
+                    <!-- Using letter 'f' for Facebook icon simplicity -->
+                    <button class="social-btn facebook">f</button> 
+                    <button class="social-btn google"><img src="images/google-icon.svg" alt="Google"></button>
+                </div>
+                
+                <div class="signup-link">
+                    Don't have an account? <a href="#">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- This script does not need to be changed -->
+    <script src="login.js"></script>
+</body>
+</html>

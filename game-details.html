@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Details</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <!-- A wrapper to scope our new styles -->
+    <div class="details-page-wrapper">
+        <div class="details-content-container">
+
+            <!-- Banner Image Section -->
+            <div class="details-banner">
+                <img id="banner-img" src="" alt="Game Banner">
+            </div>
+
+            <!-- Main Header Section -->
+            <div class="details-header">
+                <img id="game-icon" src="" alt="Game Icon" class="header-game-icon">
+                <div class="header-info">
+                    <h1 id="game-title"></h1>
+                    <div class="header-creator-info">
+                        <span class="material-icons">person</span>
+                        By <strong id="game-creator"></strong>
+                    </div>
+                </div>
+                <button class="header-play-button" onclick="location.href='game.html'">
+                    <span class="material-icons">play_arrow</span>
+                </button>
+            </div>
+
+            <!-- Tab Navigation (visual only) -->
+            <div class="details-nav">
+                <a href="#" class="nav-tab active">About</a>
+                <a href="#" class="nav-tab">Store</a>
+                <a href="#" class="nav-tab">Servers</a>
+            </div>
+
+            <!-- Body Content -->
+            <div class="details-body">
+                <!-- Left Panel: Description -->
+                <div class="about-panel">
+                    <h3>Description</h3>
+                    <p id="game-description"></p>
+                </div>
+
+                <!-- Right Panel: Stats -->
+                <div class="stats-panel">
+                    <div class="stat-item">
+                        <span class="stat-label">Active</span>
+                        <span id="stat-active" class="stat-value"></span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Favorites</span>
+                        <span id="stat-favorites" class="stat-value"></span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Visits</span>
+                        <span id="stat-visits" class="stat-value"></span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Created</span>
+                        <span id="stat-created" class="stat-value"></span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Max Players</span>
+                        <span class="stat-value">50</span> <!-- Example value -->
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Genre</span>
+                        <span id="stat-genre" class="stat-value"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="config.js"></script>
+    <script src="details.js"></script>
+</body>
+</html>
